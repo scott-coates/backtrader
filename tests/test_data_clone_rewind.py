@@ -1,5 +1,7 @@
 import pandas as pd
 
+import testcommon  # puts this checkout on sys.path
+
 import backtrader as bt
 
 
